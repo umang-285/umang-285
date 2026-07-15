@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋 I'm Umang Patel
 
-<!--
-**umang-285/umang-285** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Python Backend Developer | AI Engineer
 
-Here are some ideas to get you started:
+7+ years of experience building scalable backend systems using Python, Django, FastAPI, PostgreSQL, AWS, and Azure OpenAI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+🐍 Python
+⚡ FastAPI
+🌐 Django & DRF
+🤖 Azure OpenAI
+🧠 LangChain
+🐳 Docker
+☁️ AWS
+🗄 PostgreSQL
+🔍 Vector Search
+
+## Current Focus
+
+- LLM Applications
+- AI Agents
+- RAG Systems
+- Backend Architecture
+- Prompt Engineering
+
+## Connect
+
+LinkedIn
+Email
+Portfolio
